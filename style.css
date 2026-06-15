@@ -1,0 +1,186 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #001122 0%, #002244 100%); 
+    color: #ffffff; 
+    padding: 40px;
+    position: relative;
+}
+
+.header {
+    background: linear-gradient(135deg, #003366 0%, #004466 100%); 
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); 
+    
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.nav {
+    margin-top: 10px;
+}
+
+.nav a {
+    color: #00bfff;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold; 
+}
+
+.nav a:hover {
+    text-decoration: underline;
+    color: #87ceeb; 
+}
+
+.footer {
+    background: linear-gradient(135deg, #003366 0%, #004466 100%); 
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+    margin-top: 40px;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.5); 
+}
+
+.content {
+    padding: 20px;
+}
+
+form{
+    background: linear-gradient(135deg, #003355 40%,#003366 100%);
+    color: white;
+    width: 300px;
+    padding: 50px;
+    border-radius: 10px;
+    border: 1px solid aqua;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(2, 14, 15, 0.7);
+    cursor: pointer;
+}
+form:hover{
+     box-shadow: 0 4px 12px rgba(33, 244, 233, 0.863);
+}
+input ,select{
+    background: #004455;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 2px solid aqua;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(1, 19, 21, 0.7);
+    color: white;
+}
+input:hover ,select:hover{
+    transform: translateY(-2px);
+    border: 2px solid aquamarine;
+    box-shadow: 0 4px 12px rgba(230, 37, 244, 0.7);
+    color: aqua;
+    
+}
+input:focus , select:focus{
+    border: 2px solid aquamarine;
+    box-shadow: 0 4px 12px rgba(8, 219, 243, 0.7);
+    outline: none;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #87ceeb;
+}
+
+button {
+    background: linear-gradient(135deg, #006699 0%, #0088cc 100%); /* Gradient button */
+    color: #ffffff;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0088cc 0%, #00bfff 100%); /* Brighter gradient on hover */
+    transform: translateY(-2px); /* Subtle lift effect */
+}
+
+a {
+    text-decoration: none;
+    color: #00bfff; /* Bright blue for clarity */
+    font-weight: bold;
+}
+
+ul {
+    background: linear-gradient(135deg, #002244 0%, #003355 100%); /* Gradient list background */
+    color: #ffffff;
+    padding: 15px;
+    width: 300px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+ul li {
+    list-style: none;
+    margin: 8px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    background: linear-gradient(135deg, #002244 0%, #003355 100%); /* Gradient table */
+    color: #ffffff;
+    margin-top: 10px;
+    border-radius: 5px;
+    overflow: hidden; /* For rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+table th, table td {
+    border: 1px solid #004466;
+    padding: 10px; /* Increased padding */
+}
+
+table th {
+    background: linear-gradient(135deg, #006699 0%, #0088cc 100%); /* Gradient header */
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 8px 12px; /* Increased padding */
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.btn-tambah {
+    background: linear-gradient(135deg, #006400 0%, #58e958 100%); /* Bright green gradient */
+}
+
+.btn-edit {
+    background: linear-gradient(135deg, #ff6600 0%, #f1c977 100%); /* Bright orange gradient */
+}
+
+.btn-hapus {
+    background: linear-gradient(135deg, #cc0000 0%, #ff3333 100%); /* Bright red gradient */
+}
+
+.btn-kembali {
+    background: linear-gradient(135deg, #000080 0%, #9c3ceb 100%); /* Dark to medium blue gradient */
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.marquee-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 20s linear forwards;
+    animation-iteration-count: 1;
+}
